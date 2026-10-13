@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "base": "http://127.0.0.1:3005",
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "checks": [
+    "five homepage/library books",
+    "all five complete directories",
+    "chapter search",
+    "18/20px fonts",
+    "paper color and focus",
+    "copy chapter",
+    "image zoom and keyboard close",
+    "section-level reading resume",
+    "mobile drawer/navigation",
+    "locally scrolling wide tables",
+    "no page overflow",
+    "SSR content and navigation without JS"
+  ],
+  "errors": []
+}

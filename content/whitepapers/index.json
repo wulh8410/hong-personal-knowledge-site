@@ -1,0 +1,1082 @@
+[
+  {
+    "slug": "wechat-store",
+    "title": "微信小店开店与经营指南",
+    "subtitle": "从入驻上架，到发货售后、营销与日常经营",
+    "audience": "准备开店，或刚开始经营微信小店的商家",
+    "pitch": "把店开好，把每一笔订单接住。",
+    "color": "#087b41",
+    "version": "V14",
+    "date": "2026-10-04",
+    "outcomes": [
+      "完成注册与商品上架",
+      "配好物流、客服和售后",
+      "用营销工具与数据改善经营"
+    ],
+    "chars": 101899,
+    "images": 135,
+    "tables": 42,
+    "sourceFile": "微信小店新商家经营白皮书_V14_开店与基础经营流程版.docx",
+    "published": "2026-10-13",
+    "pages": [
+      {
+        "slug": "introduction",
+        "title": "序章 先把一家能正常卖货的小店开起来",
+        "label": "序章 先把一家能正常卖货的小店开起来",
+        "kind": "introduction",
+        "number": 0,
+        "part": "开始阅读",
+        "characters": 1343,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-01",
+        "title": "完成注册入驻并开通小店",
+        "label": "第1章 完成注册入驻并开通小店",
+        "kind": "chapter",
+        "number": 1,
+        "part": "",
+        "characters": 4542,
+        "imageCount": 4
+      },
+      {
+        "slug": "chapter-02",
+        "title": "完善店铺信息与基础设置",
+        "label": "第2章 完善店铺信息与基础设置",
+        "kind": "chapter",
+        "number": 2,
+        "part": "",
+        "characters": 11833,
+        "imageCount": 19
+      },
+      {
+        "slug": "chapter-03",
+        "title": "看懂保证金、费用与货款",
+        "label": "第3章 看懂保证金、费用与货款",
+        "kind": "chapter",
+        "number": 3,
+        "part": "",
+        "characters": 2149,
+        "imageCount": 3
+      },
+      {
+        "slug": "chapter-04",
+        "title": "申请经营类目并发布商品",
+        "label": "第4章 申请经营类目并发布商品",
+        "kind": "chapter",
+        "number": 4,
+        "part": "",
+        "characters": 6998,
+        "imageCount": 14
+      },
+      {
+        "slug": "chapter-05",
+        "title": "接单前配好物流与退货",
+        "label": "第5章 接单前配好物流与退货",
+        "kind": "chapter",
+        "number": 5,
+        "part": "",
+        "characters": 2627,
+        "imageCount": 6
+      },
+      {
+        "slug": "chapter-06",
+        "title": "收到订单以后怎样发货",
+        "label": "第6章 收到订单以后怎样发货",
+        "kind": "chapter",
+        "number": 6,
+        "part": "",
+        "characters": 2742,
+        "imageCount": 6
+      },
+      {
+        "slug": "chapter-07",
+        "title": "接待咨询并处理售后",
+        "label": "第7章 接待咨询并处理售后",
+        "kind": "chapter",
+        "number": 7,
+        "part": "",
+        "characters": 3879,
+        "imageCount": 11
+      },
+      {
+        "slug": "chapter-08",
+        "title": "基础准备完成后开始自己卖货",
+        "label": "第8章 基础准备完成后开始自己卖货",
+        "kind": "chapter",
+        "number": 8,
+        "part": "",
+        "characters": 2385,
+        "imageCount": 3
+      },
+      {
+        "slug": "chapter-09",
+        "title": "用优惠券、一起买、礼物与会员经营",
+        "label": "第9章 用优惠券、一起买、礼物与会员经营",
+        "kind": "chapter",
+        "number": 9,
+        "part": "",
+        "characters": 14360,
+        "imageCount": 22
+      },
+      {
+        "slug": "chapter-10",
+        "title": "通过优选联盟合作卖货",
+        "label": "第10章 通过优选联盟合作卖货",
+        "kind": "chapter",
+        "number": 10,
+        "part": "",
+        "characters": 13089,
+        "imageCount": 22
+      },
+      {
+        "slug": "chapter-11",
+        "title": "选择和使用小店广告、微信豆与ADQ",
+        "label": "第11章 选择和使用小店广告、微信豆与ADQ",
+        "kind": "chapter",
+        "number": 11,
+        "part": "",
+        "characters": 10611,
+        "imageCount": 11
+      },
+      {
+        "slug": "chapter-12",
+        "title": "维护店铺体验分，按规则经营",
+        "label": "第12章 维护店铺体验分，按规则经营",
+        "kind": "chapter",
+        "number": 12,
+        "part": "",
+        "characters": 11485,
+        "imageCount": 5
+      },
+      {
+        "slug": "chapter-13",
+        "title": "用电商罗盘看反馈，再回到经营中改进",
+        "label": "第13章 用电商罗盘看反馈，再回到经营中改进",
+        "kind": "chapter",
+        "number": 13,
+        "part": "",
+        "characters": 3661,
+        "imageCount": 10
+      },
+      {
+        "slug": "appendix-a",
+        "title": "常用术语与口径",
+        "label": "附录A 常用术语与口径",
+        "kind": "appendix",
+        "number": "A",
+        "part": "",
+        "characters": 1334,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-b",
+        "title": "开店与经营核对表",
+        "label": "附录B 开店与经营核对表",
+        "kind": "appendix",
+        "number": "B",
+        "part": "",
+        "characters": 1450,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-c",
+        "title": "新商家常见问题100问",
+        "label": "附录C 新商家常见问题100问",
+        "kind": "appendix",
+        "number": "C",
+        "part": "",
+        "characters": 6900,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-d",
+        "title": "规则入口与资料查验",
+        "label": "附录D 规则入口与资料查验",
+        "kind": "appendix",
+        "number": "D",
+        "part": "",
+        "characters": 3275,
+        "imageCount": 0
+      }
+    ]
+  },
+  {
+    "slug": "wechat-ads",
+    "title": "视频号与微信小店投放实战指南",
+    "subtitle": "小店投放、微信豆、ADQ：怎么选、怎么投、怎么看结果",
+    "audience": "已有可售商品，准备开始付费推广的商家",
+    "pitch": "先看懂成交路径，再花第一笔预算。",
+    "color": "#2458d3",
+    "version": "V2.0",
+    "date": "2026-10-07",
+    "outcomes": [
+      "选出合适的投放工具",
+      "理解直播、短引与短挂",
+      "记录成本、成交与退款"
+    ],
+    "chars": 28700,
+    "images": 29,
+    "tables": 9,
+    "sourceFile": "微信小店与视频号投放白皮书_V2.docx",
+    "published": "2026-10-13",
+    "pages": [
+      {
+        "slug": "introduction",
+        "title": "阅读说明",
+        "label": "阅读说明",
+        "kind": "introduction",
+        "number": 0,
+        "part": "开始阅读",
+        "characters": 718,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-01",
+        "title": "先看懂工具和成交路径",
+        "label": "第1章 先看懂工具和成交路径",
+        "kind": "chapter",
+        "number": 1,
+        "part": "",
+        "characters": 3904,
+        "imageCount": 5
+      },
+      {
+        "slug": "chapter-02",
+        "title": "投放前准备和预算判断",
+        "label": "第2章 投放前准备和预算判断",
+        "kind": "chapter",
+        "number": 2,
+        "part": "",
+        "characters": 1563,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-03",
+        "title": "小店投放的开户 商品托管与直播推广",
+        "label": "第3章 小店投放的开户 商品托管与直播推广",
+        "kind": "chapter",
+        "number": 3,
+        "part": "",
+        "characters": 3058,
+        "imageCount": 10
+      },
+      {
+        "slug": "chapter-04",
+        "title": "微信豆直播和商品加热",
+        "label": "第4章 微信豆直播和商品加热",
+        "kind": "chapter",
+        "number": 4,
+        "part": "",
+        "characters": 2425,
+        "imageCount": 4
+      },
+      {
+        "slug": "chapter-05",
+        "title": "ADQ账户和投放流程",
+        "label": "第5章 ADQ账户和投放流程",
+        "kind": "chapter",
+        "number": 5,
+        "part": "",
+        "characters": 3337,
+        "imageCount": 6
+      },
+      {
+        "slug": "chapter-06",
+        "title": "直播投放和现场承接",
+        "label": "第6章 直播投放和现场承接",
+        "kind": "chapter",
+        "number": 6,
+        "part": "",
+        "characters": 1036,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-07",
+        "title": "短视频引流直播间",
+        "label": "第7章 短视频引流直播间",
+        "kind": "chapter",
+        "number": 7,
+        "part": "",
+        "characters": 852,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-08",
+        "title": "短视频挂车和商品成交投放",
+        "label": "第8章 短视频挂车和商品成交投放",
+        "kind": "chapter",
+        "number": 8,
+        "part": "",
+        "characters": 1085,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-09",
+        "title": "素材 人群和审核",
+        "label": "第9章 素材 人群和审核",
+        "kind": "chapter",
+        "number": 9,
+        "part": "",
+        "characters": 908,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-10",
+        "title": "数据检查 控制成本和问题排查",
+        "label": "第10章 数据检查 控制成本和问题排查",
+        "kind": "chapter",
+        "number": 10,
+        "part": "",
+        "characters": 1399,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-11",
+        "title": "从案例中学习投放方法",
+        "label": "第11章 从案例中学习投放方法",
+        "kind": "chapter",
+        "number": 11,
+        "part": "",
+        "characters": 1951,
+        "imageCount": 3
+      },
+      {
+        "slug": "chapter-12",
+        "title": "新手最小可执行投放路径",
+        "label": "第12章 新手最小可执行投放路径",
+        "kind": "chapter",
+        "number": 12,
+        "part": "",
+        "characters": 2368,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-a",
+        "title": "首次投放操作核对表",
+        "label": "附录A 首次投放操作核对表",
+        "kind": "appendix",
+        "number": "A",
+        "part": "",
+        "characters": 405,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-b",
+        "title": "投放记录与客服排查模板",
+        "label": "附录B 投放记录与客服排查模板",
+        "kind": "appendix",
+        "number": "B",
+        "part": "",
+        "characters": 404,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-c",
+        "title": "新手常见问题",
+        "label": "附录C 新手常见问题",
+        "kind": "appendix",
+        "number": "C",
+        "part": "",
+        "characters": 1248,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-d",
+        "title": "入口核对与资料注释",
+        "label": "附录D 入口核对与资料注释",
+        "kind": "appendix",
+        "number": "D",
+        "part": "",
+        "characters": 2400,
+        "imageCount": 0
+      }
+    ]
+  },
+  {
+    "slug": "ai-tools",
+    "title": "AI工具上手与应用指南",
+    "subtitle": "按工作任务选工具：写作、做图、视频、办公与自动化",
+    "audience": "想把AI用进日常工作的职场人和内容创作者",
+    "pitch": "从手上的一件工作，找到用得上的AI。",
+    "color": "#8b5e20",
+    "version": "V1.0",
+    "date": "2026-10-11",
+    "outcomes": [
+      "按任务选择工具",
+      "把要求讲清并检查成果",
+      "照着模板完成第一次练习"
+    ],
+    "chars": 29607,
+    "images": 2,
+    "tables": 5,
+    "sourceFile": "AI工具白皮书_V1.docx",
+    "published": "2026-10-13",
+    "pages": [
+      {
+        "slug": "introduction",
+        "title": "阅读指南",
+        "label": "阅读指南",
+        "kind": "introduction",
+        "number": 0,
+        "part": "开始阅读",
+        "characters": 426,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-01",
+        "title": "先看任务，再选产品",
+        "label": "第1章　先看任务，再选产品",
+        "kind": "chapter",
+        "number": 1,
+        "part": "",
+        "characters": 1369,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-02",
+        "title": "把需求说清楚，把结果检查清楚",
+        "label": "第2章　把需求说清楚，把结果检查清楚",
+        "kind": "chapter",
+        "number": 2,
+        "part": "",
+        "characters": 1188,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-03",
+        "title": "通用助手 写作 解释与日常分析",
+        "label": "第3章　通用助手 写作 解释与日常分析",
+        "kind": "chapter",
+        "number": 3,
+        "part": "",
+        "characters": 3946,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-04",
+        "title": "检索与知识库 让回答回到资料",
+        "label": "第4章　检索与知识库 让回答回到资料",
+        "kind": "chapter",
+        "number": 4,
+        "part": "",
+        "characters": 1810,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-05",
+        "title": "图像与设计 从需求到可用画面",
+        "label": "第5章　图像与设计 从需求到可用画面",
+        "kind": "chapter",
+        "number": 5,
+        "part": "",
+        "characters": 2552,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-06",
+        "title": "视频 数字人与声音",
+        "label": "第6章　视频 数字人与声音",
+        "kind": "chapter",
+        "number": 6,
+        "part": "",
+        "characters": 2650,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-07",
+        "title": "办公交付 文档 PPT 表格和桌面任务",
+        "label": "第7章　办公交付 文档 PPT 表格和桌面任务",
+        "kind": "chapter",
+        "number": 7,
+        "part": "",
+        "characters": 2427,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-08",
+        "title": "AI编程 从明确的小工具开始",
+        "label": "第8章　AI编程 从明确的小工具开始",
+        "kind": "chapter",
+        "number": 8,
+        "part": "",
+        "characters": 2333,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-09",
+        "title": "智能体与自动化 让稳定的步骤连续执行",
+        "label": "第9章　智能体与自动化 让稳定的步骤连续执行",
+        "kind": "chapter",
+        "number": 9,
+        "part": "",
+        "characters": 2901,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-10",
+        "title": "六个实际案例 看过程，也看边界",
+        "label": "第10章　六个实际案例 看过程，也看边界",
+        "kind": "chapter",
+        "number": 10,
+        "part": "",
+        "characters": 2168,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-11",
+        "title": "把工具用进工作 五条可以照着练的路线",
+        "label": "第11章　把工具用进工作 五条可以照着练的路线",
+        "kind": "chapter",
+        "number": 11,
+        "part": "",
+        "characters": 1541,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-a",
+        "title": "官方入口速查",
+        "label": "附录A　官方入口速查",
+        "kind": "appendix",
+        "number": "A",
+        "part": "",
+        "characters": 1316,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-b",
+        "title": "八份可复制的任务模板",
+        "label": "附录B　八份可复制的任务模板",
+        "kind": "appendix",
+        "number": "B",
+        "part": "",
+        "characters": 931,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-c",
+        "title": "使用中最常见的十个问题",
+        "label": "附录C　使用中最常见的十个问题",
+        "kind": "appendix",
+        "number": "C",
+        "part": "",
+        "characters": 822,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-d",
+        "title": "资料来源与版本说明",
+        "label": "附录D　资料来源与版本说明",
+        "kind": "appendix",
+        "number": "D",
+        "part": "",
+        "characters": 1475,
+        "imageCount": 0
+      }
+    ]
+  },
+  {
+    "slug": "workbuddy",
+    "title": "WorkBuddy办公实战指南",
+    "subtitle": "从第一个任务，到文档、表格、PPT与自动化工作流",
+    "audience": "需要处理办公文件的职场人和小团队负责人",
+    "pitch": "让AI交付一份真正用得上的工作成果。",
+    "color": "#0b0f14",
+    "version": "V1.0",
+    "date": "2026-10-13",
+    "outcomes": [
+      "完成第一个文件任务",
+      "按Word、Excel、PPT场景练习",
+      "沉淀技能与自动化流程"
+    ],
+    "chars": 30765,
+    "images": 27,
+    "tables": 10,
+    "sourceFile": "WorkBuddy白皮书_V1.0.docx",
+    "published": "2026-10-13",
+    "pages": [
+      {
+        "slug": "introduction",
+        "title": "阅读说明",
+        "label": "阅读说明",
+        "kind": "introduction",
+        "number": 0,
+        "part": "开始阅读",
+        "characters": 757,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-01",
+        "title": "WorkBuddy是什么，可以交给它什么工作",
+        "label": "第1章 WorkBuddy是什么，可以交给它什么工作",
+        "kind": "chapter",
+        "number": 1,
+        "part": "第一篇 使用手册",
+        "characters": 1178,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-02",
+        "title": "找到入口，安装并完成登录",
+        "label": "第2章 找到入口，安装并完成登录",
+        "kind": "chapter",
+        "number": 2,
+        "part": "第一篇 使用手册",
+        "characters": 1214,
+        "imageCount": 2
+      },
+      {
+        "slug": "chapter-03",
+        "title": "认识任务、工作空间与结果区",
+        "label": "第3章 认识任务、工作空间与结果区",
+        "kind": "chapter",
+        "number": 3,
+        "part": "第一篇 使用手册",
+        "characters": 1038,
+        "imageCount": 4
+      },
+      {
+        "slug": "chapter-04",
+        "title": "第一次动手：会议记录变成纪要与待办",
+        "label": "第4章 第一次动手：会议记录变成纪要与待办",
+        "kind": "chapter",
+        "number": 4,
+        "part": "第一篇 使用手册",
+        "characters": 1239,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-05",
+        "title": "把要求说清楚，减少反复改稿",
+        "label": "第5章 把要求说清楚，减少反复改稿",
+        "kind": "chapter",
+        "number": 5,
+        "part": "第一篇 使用手册",
+        "characters": 824,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-06",
+        "title": "安装并用好一个Skill",
+        "label": "第6章 安装并用好一个Skill",
+        "kind": "chapter",
+        "number": 6,
+        "part": "第一篇 使用手册",
+        "characters": 937,
+        "imageCount": 2
+      },
+      {
+        "slug": "chapter-07",
+        "title": "使用专家与专家团",
+        "label": "第7章 使用专家与专家团",
+        "kind": "chapter",
+        "number": 7,
+        "part": "第一篇 使用手册",
+        "characters": 631,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-08",
+        "title": "连接办公工具：先授权，再验证",
+        "label": "第8章 连接办公工具：先授权，再验证",
+        "kind": "chapter",
+        "number": 8,
+        "part": "第一篇 使用手册",
+        "characters": 1096,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-09",
+        "title": "资料库与IMA：让资料参与具体工作",
+        "label": "第9章 资料库与IMA：让资料参与具体工作",
+        "kind": "chapter",
+        "number": 9,
+        "part": "第一篇 使用手册",
+        "characters": 1362,
+        "imageCount": 2
+      },
+      {
+        "slug": "chapter-10",
+        "title": "Word：把已有材料写成能交付的文档",
+        "label": "第10章 Word：把已有材料写成能交付的文档",
+        "kind": "chapter",
+        "number": 10,
+        "part": "第二篇 实战应用与案例",
+        "characters": 1316,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-11",
+        "title": "Excel：先定统计口径，再分析和出图",
+        "label": "第11章 Excel：先定统计口径，再分析和出图",
+        "kind": "chapter",
+        "number": 11,
+        "part": "第二篇 实战应用与案例",
+        "characters": 1130,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-12",
+        "title": "PPT：先讲清汇报，再处理视觉",
+        "label": "第12章 PPT：先讲清汇报，再处理视觉",
+        "kind": "chapter",
+        "number": 12,
+        "part": "第二篇 实战应用与案例",
+        "characters": 1023,
+        "imageCount": 2
+      },
+      {
+        "slug": "chapter-13",
+        "title": "文件、发票与邮件：先限定操作范围",
+        "label": "第13章 文件、发票与邮件：先限定操作范围",
+        "kind": "chapter",
+        "number": 13,
+        "part": "第二篇 实战应用与案例",
+        "characters": 1090,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-14",
+        "title": "调研与资讯：每个结论都要能查回去",
+        "label": "第14章 调研与资讯：每个结论都要能查回去",
+        "kind": "chapter",
+        "number": 14,
+        "part": "第二篇 实战应用与案例",
+        "characters": 887,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-15",
+        "title": "会议与项目协作：从记录走到可执行事项",
+        "label": "第15章 会议与项目协作：从记录走到可执行事项",
+        "kind": "chapter",
+        "number": 15,
+        "part": "第二篇 实战应用与案例",
+        "characters": 934,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-16",
+        "title": "内容与设计：先有事实，再选择表达",
+        "label": "第16章 内容与设计：先有事实，再选择表达",
+        "kind": "chapter",
+        "number": 16,
+        "part": "第二篇 实战应用与案例",
+        "characters": 1037,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-17",
+        "title": "网站与小程序：从预览到正式发布",
+        "label": "第17章 网站与小程序：从预览到正式发布",
+        "kind": "chapter",
+        "number": 17,
+        "part": "第二篇 实战应用与案例",
+        "characters": 1393,
+        "imageCount": 3
+      },
+      {
+        "slug": "chapter-18",
+        "title": "积累上下文，让下次少解释一些",
+        "label": "第18章 积累上下文，让下次少解释一些",
+        "kind": "chapter",
+        "number": 18,
+        "part": "第三篇 进阶方法",
+        "characters": 886,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-19",
+        "title": "将跑通的做法做成自己的技能和专家",
+        "label": "第19章 将跑通的做法做成自己的技能和专家",
+        "kind": "chapter",
+        "number": 19,
+        "part": "第三篇 进阶方法",
+        "characters": 866,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-20",
+        "title": "多专家分工：减少等待，也保留统一检查",
+        "label": "第20章 多专家分工：减少等待，也保留统一检查",
+        "kind": "chapter",
+        "number": 20,
+        "part": "第三篇 进阶方法",
+        "characters": 751,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-21",
+        "title": "手机接续与自动化：先跑通一次，再定时",
+        "label": "第21章 手机接续与自动化：先跑通一次，再定时",
+        "kind": "chapter",
+        "number": 21,
+        "part": "第三篇 进阶方法",
+        "characters": 1515,
+        "imageCount": 4
+      },
+      {
+        "slug": "chapter-22",
+        "title": "技巧、费用与故障排查",
+        "label": "第22章 技巧、费用与故障排查",
+        "kind": "chapter",
+        "number": 22,
+        "part": "第三篇 进阶方法",
+        "characters": 1315,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-23",
+        "title": "选择与你岗位最接近的起点",
+        "label": "第23章 选择与你岗位最接近的起点",
+        "kind": "chapter",
+        "number": 23,
+        "part": "第四篇 岗位与行业路线",
+        "characters": 1493,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-24",
+        "title": "行业与团队：从个人用法走向共同使用",
+        "label": "第24章 行业与团队：从个人用法走向共同使用",
+        "kind": "chapter",
+        "number": 24,
+        "part": "第四篇 岗位与行业路线",
+        "characters": 1569,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-a",
+        "title": "官方入口与版本核对",
+        "label": "附录A 官方入口与版本核对",
+        "kind": "appendix",
+        "number": "A",
+        "part": "第四篇 岗位与行业路线",
+        "characters": 381,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-b",
+        "title": "可复制的通用任务模板",
+        "label": "附录B 可复制的通用任务模板",
+        "kind": "appendix",
+        "number": "B",
+        "part": "第四篇 岗位与行业路线",
+        "characters": 746,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-c",
+        "title": "场景与能力速查",
+        "label": "附录C 场景与能力速查",
+        "kind": "appendix",
+        "number": "C",
+        "part": "第四篇 岗位与行业路线",
+        "characters": 375,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-d",
+        "title": "常见问题与资料来源",
+        "label": "附录D 常见问题与资料来源",
+        "kind": "appendix",
+        "number": "D",
+        "part": "第四篇 岗位与行业路线",
+        "characters": 1416,
+        "imageCount": 0
+      }
+    ]
+  },
+  {
+    "slug": "geo",
+    "title": "企业GEO实战指南",
+    "subtitle": "从AI搜索中的企业信息，到内容建设、效果监测与咨询承接",
+    "audience": "企业负责人、市场内容人员与销售负责人",
+    "pitch": "让客户通过AI搜索，更准确地了解你。",
+    "color": "#bb4836",
+    "version": "V1.0",
+    "date": "2026-10-05",
+    "outcomes": [
+      "整理可核验的企业事实",
+      "围绕客户问题建设内容",
+      "记录可见性、咨询与后续商机"
+    ],
+    "chars": 27588,
+    "images": 17,
+    "tables": 22,
+    "sourceFile": "GEO实战白皮书_V1.0.docx",
+    "published": "2026-10-13",
+    "pages": [
+      {
+        "slug": "introduction",
+        "title": "阅读说明｜先理解目标，再开始发内容",
+        "label": "阅读说明｜先理解目标，再开始发内容",
+        "kind": "introduction",
+        "number": 0,
+        "part": "开始阅读",
+        "characters": 1127,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-01",
+        "title": "什么是GEO，企业为什么要了解它",
+        "label": "第1章｜什么是GEO，企业为什么要了解它",
+        "kind": "chapter",
+        "number": 1,
+        "part": "",
+        "characters": 1929,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-02",
+        "title": "企业开始前，先选对试点",
+        "label": "第2章｜企业开始前，先选对试点",
+        "kind": "chapter",
+        "number": 2,
+        "part": "",
+        "characters": 1540,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-03",
+        "title": "把企业事实整理成可发布的资料",
+        "label": "第3章｜把企业事实整理成可发布的资料",
+        "kind": "chapter",
+        "number": 3,
+        "part": "",
+        "characters": 1705,
+        "imageCount": 2
+      },
+      {
+        "slug": "chapter-04",
+        "title": "找出客户真正会问的问题",
+        "label": "第4章｜找出客户真正会问的问题",
+        "kind": "chapter",
+        "number": 4,
+        "part": "",
+        "characters": 1599,
+        "imageCount": 4
+      },
+      {
+        "slug": "chapter-05",
+        "title": "选入口、测基线：先保存当前状态",
+        "label": "第5章｜选入口、测基线：先保存当前状态",
+        "kind": "chapter",
+        "number": 5,
+        "part": "",
+        "characters": 1667,
+        "imageCount": 3
+      },
+      {
+        "slug": "chapter-06",
+        "title": "写出客户能据此做决定的内容",
+        "label": "第6章｜写出客户能据此做决定的内容",
+        "kind": "chapter",
+        "number": 6,
+        "part": "",
+        "characters": 1703,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-07",
+        "title": "让内容公开可用，企业信息可以核查",
+        "label": "第7章｜让内容公开可用，企业信息可以核查",
+        "kind": "chapter",
+        "number": 7,
+        "part": "",
+        "characters": 1634,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-08",
+        "title": "发布与宣传：让合适的人找到内容",
+        "label": "第8章｜发布与宣传：让合适的人找到内容",
+        "kind": "chapter",
+        "number": 8,
+        "part": "",
+        "characters": 1540,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-09",
+        "title": "监测效果：从一条回答到一份可比较报告",
+        "label": "第9章｜监测效果：从一条回答到一份可比较报告",
+        "kind": "chapter",
+        "number": 9,
+        "part": "",
+        "characters": 1758,
+        "imageCount": 5
+      },
+      {
+        "slug": "chapter-10",
+        "title": "把被看见变成有效咨询与成交",
+        "label": "第10章｜把被看见变成有效咨询与成交",
+        "kind": "chapter",
+        "number": 10,
+        "part": "",
+        "characters": 1776,
+        "imageCount": 0
+      },
+      {
+        "slug": "chapter-11",
+        "title": "读懂实际案例，找到自己能借鉴的动作",
+        "label": "第11章｜读懂实际案例，找到自己能借鉴的动作",
+        "kind": "chapter",
+        "number": 11,
+        "part": "",
+        "characters": 2013,
+        "imageCount": 1
+      },
+      {
+        "slug": "chapter-12",
+        "title": "企业的30／60／90天执行安排",
+        "label": "第12章｜企业的30／60／90天执行安排",
+        "kind": "chapter",
+        "number": 12,
+        "part": "",
+        "characters": 1854,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-a",
+        "title": "可以直接复制的企业工作表",
+        "label": "附录A｜可以直接复制的企业工作表",
+        "kind": "appendix",
+        "number": "A",
+        "part": "",
+        "characters": 1681,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-b",
+        "title": "小白企业常见的20个问题",
+        "label": "附录B｜小白企业常见的20个问题",
+        "kind": "appendix",
+        "number": "B",
+        "part": "",
+        "characters": 1403,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-c",
+        "title": "术语表",
+        "label": "附录C｜术语表",
+        "kind": "appendix",
+        "number": "C",
+        "part": "",
+        "characters": 350,
+        "imageCount": 0
+      },
+      {
+        "slug": "appendix-d",
+        "title": "来源与证据说明",
+        "label": "附录D｜来源与证据说明",
+        "kind": "appendix",
+        "number": "D",
+        "part": "",
+        "characters": 2270,
+        "imageCount": 0
+      }
+    ]
+  }
+]

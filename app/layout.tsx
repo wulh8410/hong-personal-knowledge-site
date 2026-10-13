@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import "./globals.css"
+import "./whitepapers.css"
 
 import { Footer } from "@/components/layout/Footer"
 import { Header } from "@/components/layout/Header"

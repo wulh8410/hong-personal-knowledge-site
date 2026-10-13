@@ -9,6 +9,8 @@ import { getFeaturedArticles, getKnowledgeBases } from "@/lib/content"
 import { siteConfig } from "@/lib/constants"
 import { faqJsonLd, personJsonLd, profilePageJsonLd, websiteJsonLd } from "@/lib/seo"
 import { formatDate } from "@/lib/utils"
+import { BookRow } from "@/components/whitepapers/BookRow"
+import { whitepapers } from "@/lib/whitepapers"
 
 const capabilityTrack = [
   {
@@ -315,6 +317,20 @@ export default function HomePage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </Container>
+      </section>
+
+      <section className="border-b border-line bg-paper py-16 lg:py-20" aria-labelledby="home-whitepapers-title">
+        <Container>
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <SectionLabel title="白皮书 · 系统阅读" />
+              <h2 id="home-whitepapers-title" className="mt-7 text-[28px] font-semibold leading-normal sm:text-[42px]">把复杂的事，<br />写成可以照着走的指南。</h2>
+              <p className="mt-4 max-w-2xl text-sm leading-8 text-ink/60">围绕微信经营、AI应用与GEO，选一本与你当下工作有关的，从第一步开始。</p>
+            </div>
+            <Link href="/whitepapers" className="wp-link">查看全部白皮书 <ArrowRight size={16} /></Link>
+          </div>
+          <div className="mt-8">{whitepapers.map((book) => <BookRow key={book.slug} book={book} compact />)}</div>
         </Container>
       </section>
 

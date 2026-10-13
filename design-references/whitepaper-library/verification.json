@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "bookChapterCounts": [
+    13,
+    12,
+    11,
+    24,
+    12
+  ],
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "checks": [
+    "five home entries",
+    "three library layouts",
+    "five actual chapter directories",
+    "five excerpt readers",
+    "next chapter",
+    "desktop focus",
+    "mobile drawer / Escape / chapter choice",
+    "same browser resume",
+    "no horizontal overflow"
+  ],
+  "errors": []
+}

@@ -3,9 +3,10 @@ import type { MetadataRoute } from "next"
 import { getAllArticles, getAllCourseLessons, getCourseTracks, getKnowledgeBases } from "@/lib/content"
 import { siteConfig } from "@/lib/constants"
 import { absoluteUrl } from "@/lib/utils"
+import { whitepapers } from "@/lib/whitepapers"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "/about", "/knowledge", "/articles", "/courses", "/cases", "/privacy", "/terms"].map((path) => ({
+  const staticRoutes = ["", "/about", "/whitepapers", "/knowledge", "/articles", "/courses", "/cases", "/privacy", "/terms"].map((path) => ({
     url: absoluteUrl(path || "/"),
     lastModified: new Date(),
     changeFrequency: "weekly" as const,
@@ -40,5 +41,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.72
   }))
 
-  return [...staticRoutes, ...knowledgeRoutes, ...articleRoutes, ...courseRoutes, ...lessonRoutes]
+  const whitepaperRoutes = whitepapers.flatMap((book) => [
+    { url: absoluteUrl(`/whitepapers/${book.slug}`), lastModified: new Date(book.published), changeFrequency: "monthly" as const, priority: 0.85 },
+    ...book.pages.map((page) => ({ url: absoluteUrl(`/whitepapers/${book.slug}/${page.slug}`), lastModified: new Date(book.published), changeFrequency: "monthly" as const, priority: 0.7 }))
+  ])
+  return [...staticRoutes, ...knowledgeRoutes, ...articleRoutes, ...courseRoutes, ...lessonRoutes, ...whitepaperRoutes]
 }

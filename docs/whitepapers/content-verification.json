@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "base": "http://127.0.0.1:3005",
+  "pages": 97,
+  "mainChapters": 72,
+  "bodyTextCharacters": 212445,
+  "imageReferences": 211,
+  "originalAssetsVerified": 210,
+  "tables": 88,
+  "checkedSectionAnchors": 760,
+  "checks": [
+    "every chapter served HTTP 200",
+    "all rendered body text matches import",
+    "image and table order/counts",
+    "original image hashes over HTTP",
+    "source hyperlinks retained",
+    "unique and resolvable section IDs"
+  ]
+}
