@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Script from "next/script"
 
 import "./globals.css"
 import "./whitepapers.css"
@@ -39,6 +40,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main>{children}</main>
         <Footer />
+        <Script
+          src="https://geo.hong1234.com/script.js"
+          data-website-id="9bae946e-9d78-4035-b11f-03cca9d14e4c"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   )
