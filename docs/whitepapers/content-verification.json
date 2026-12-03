@@ -1,19 +1,23 @@
 {
   "status": "passed",
-  "base": "http://127.0.0.1:3005",
-  "pages": 97,
-  "mainChapters": 72,
-  "bodyTextCharacters": 212445,
-  "imageReferences": 211,
-  "originalAssetsVerified": 210,
-  "tables": 88,
-  "checkedSectionAnchors": 760,
+  "base": "http://127.0.0.1:3007",
+  "pages": 141,
+  "mainChapters": 51,
+  "cases": 30,
+  "scenes": 45,
+  "legacyRedirects": 63,
+  "bodyTextCharacters": 319176,
+  "imageReferences": 249,
+  "originalAssetsVerified": 249,
+  "tables": 298,
+  "checkedSectionAnchors": 1122,
   "checks": [
     "every chapter served HTTP 200",
     "all rendered body text matches import",
     "image and table order/counts",
     "original image hashes over HTTP",
     "source hyperlinks retained",
-    "unique and resolvable section IDs"
+    "unique and resolvable section IDs",
+    "all legacy URLs resolve to their mapped replacement"
   ]
 }

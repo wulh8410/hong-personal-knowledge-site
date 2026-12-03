@@ -95,7 +95,13 @@ def main():
             with urlopen(args.base.rstrip("/") + f'/images/whitepapers/{book["book"]}/{filename}', timeout=45) as response:
                 assert hashlib.sha256(response.read()).hexdigest() == expected, f"Served image changed: {filename}"
             asset_count += 1
-    report = {"status": "passed", "base": args.base, "pages": len(results), "mainChapters": sum(page["kind"] == "chapter" for _, page in tasks), "bodyTextCharacters": sum(result["characters"] for result in results), "imageReferences": sum(result["images"] for result in results), "originalAssetsVerified": asset_count, "tables": sum(result["tables"] for result in results), "checkedSectionAnchors": checked_anchors, "checks": ["every chapter served HTTP 200", "all rendered body text matches import", "image and table order/counts", "original image hashes over HTTP", "source hyperlinks retained", "unique and resolvable section IDs"]}
+    redirects = json.loads((ROOT / "content/whitepapers/legacy-redirects.json").read_text(encoding="utf-8"))
+    def check_redirect(item):
+        with urlopen(args.base.rstrip("/") + item["source"], timeout=45) as response:
+            assert urlsplit(response.url).path == item["destination"], f"Legacy URL failed: {item}"
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        list(pool.map(check_redirect, redirects))
+    report = {"status": "passed", "base": args.base, "pages": len(results), "mainChapters": sum(page["kind"] == "chapter" for _, page in tasks), "cases": sum(page["kind"] == "case" for _, page in tasks), "scenes": sum(page["kind"] == "scene" for _, page in tasks), "legacyRedirects": len(redirects), "bodyTextCharacters": sum(result["characters"] for result in results), "imageReferences": sum(result["images"] for result in results), "originalAssetsVerified": asset_count, "tables": sum(result["tables"] for result in results), "checkedSectionAnchors": checked_anchors, "checks": ["every chapter served HTTP 200", "all rendered body text matches import", "image and table order/counts", "original image hashes over HTTP", "source hyperlinks retained", "unique and resolvable section IDs", "all legacy URLs resolve to their mapped replacement"]}
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False))
 

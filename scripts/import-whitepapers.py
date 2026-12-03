@@ -61,6 +61,75 @@ def plain_html(value):
     return "".join(parts)
 
 
+def outline_sections(children, heading_level, meta):
+    """Partition current Word exports using real outline levels, not printed TOCs."""
+    sections, pending = [], []
+    active = None
+    part = ""
+    in_toc = False
+    included = []
+    for node in children:
+        if node.tag not in {W + "p", W + "tbl"}:
+            continue
+        label = text(node).strip() if node.tag == W + "p" else ""
+        level = heading_level(node) if node.tag == W + "p" else 0
+        if label in {"总目录", "全书总目录"} and level:
+            in_toc = True
+            active = None
+            continue
+        chapter = re.match(r"^第\s*(\d+)\s*章[\s：:｜　]*(.+)$", label) if level else None
+        appendix = re.match(r"^附录\s*([A-Z])[\s：:｜　]*(.+)$", label) if level else None
+        case = re.match(r"^案例\s*(\d+)[\s：:]+(.+)$", label) if level == 2 and meta["structure"] == "workbuddy-cases" else None
+        scene = re.match(r"^场景\s*(\d+\.\d+)[\s：:]+(.+)$", label) if level == 3 and meta["structure"] == "scenes" else None
+        is_part = bool(level and (re.match(r"^第[一二三四五六七八九十]+(?:篇|部分)", label) or (meta["structure"] == "scenes" and re.match(r"^[一二三四五六七八九十]+、", label)) or re.match(r"^附录[：:]", label)))
+        if in_toc:
+            if chapter or is_part:
+                in_toc = False
+            else:
+                continue
+        if not sections and not pending and not (level or scene):
+            continue
+        if is_part:
+            part = label
+            pending = [node]
+            active = None
+            included.append(node)
+            continue
+        if chapter or appendix or case or scene:
+            if chapter:
+                number = int(chapter[1])
+                slug = meta["chapterSlugs"][number - 1]
+                kind, title = "chapter", chapter[2]
+                if meta["structure"] == "workbuddy-cases":
+                    part = "入门与能力配置" if number <= 3 else "30个实战案例" if number == 4 else "团队落地与避坑"
+            elif appendix:
+                number = appendix[1]
+                slug = meta.get("appendixSlugs", {}).get(number, f"appendix-{number.lower()}")
+                kind, title = "appendix", appendix[2]
+            elif case:
+                number = int(case[1])
+                slug, kind, title = f"case-{number:02d}", "case", case[2]
+            else:
+                number = scene[1]
+                slug, kind, title = f"scene-{number.replace('.', '-')}", "scene", scene[2]
+            active = {"slug": slug, "title": title.strip(), "label": label, "kind": kind, "number": number, "part": part, "headingLevel": level, "nodes": pending + [node]}
+            pending = []
+            sections.append(active)
+        elif active is not None:
+            active["nodes"].append(node)
+        elif not sections and level and not pending:
+            active = {"slug": "introduction", "title": label, "label": label, "kind": "introduction", "number": 0, "part": "开始阅读", "headingLevel": level, "nodes": [node]}
+            sections.append(active)
+        else:
+            pending.append(node)
+        included.append(node)
+    if pending:
+        raise ValueError(f"Unassigned body blocks: {meta['slug']}")
+    if not sections or len({s["slug"] for s in sections}) != len(sections):
+        raise ValueError(f"Missing or duplicate sections: {meta['slug']}")
+    return sections, included
+
+
 def import_book(source, meta):
     slug = meta["slug"]
     folder = ROOT / "content" / "whitepapers" / slug
@@ -74,6 +143,7 @@ def import_book(source, meta):
         styles = {s.get(W + "styleId"): s.find("w:name", NS).get(W + "val") for s in styles_root.findall("w:style", NS) if s.find("w:name", NS) is not None}
         rels = {r.get("Id"): r.attrib for r in ET.fromstring(archive.read("word/_rels/document.xml.rels"))}
         numbering = {}
+        numbering_starts = {}
         if "word/numbering.xml" in archive.namelist():
             nr = ET.fromstring(archive.read("word/numbering.xml"))
             abstract = {n.get(W + "abstractNumId"): n for n in nr.findall("w:abstractNum", NS)}
@@ -81,8 +151,13 @@ def import_book(source, meta):
                 aid = num.find("w:abstractNumId", NS).get(W + "val")
                 for level in abstract[aid].findall("w:lvl", NS):
                     numbering[(num.get(W + "numId"), level.get(W + "ilvl"))] = level.find("w:numFmt", NS).get(W + "val")
+                    start_node = level.find("w:start", NS)
+                    numbering_starts[(num.get(W + "numId"), level.get(W + "ilvl"))] = int(start_node.get(W + "val")) if start_node is not None else 1
 
         def heading_level(p):
+            outline = p.find("w:pPr/w:outlineLvl", NS)
+            if outline is not None:
+                return int(outline.get(W + "val")) + 1
             st = p.find("w:pPr/w:pStyle", NS)
             name = styles.get(st.get(W + "val"), "") if st is not None else ""
             match = re.match(r"heading\s*(\d+)", name, re.I)
@@ -90,12 +165,12 @@ def import_book(source, meta):
 
         children = list(root.find("w:body", NS))
         # Drop the cover and Word's printed TOC; the first genuine heading begins the text.
-        start = next(i for i, n in enumerate(children) if n.tag == W + "p" and heading_level(n) == 1)
+        start = next(i for i, n in enumerate(children) if n.tag == W + "p" and (heading_level(n) > 0 if meta.get("structure") else heading_level(n) == 1))
         sections = []
         active = None
         pending_part = []
         current_part = ""
-        for node in children[start:]:
+        for node in (children[start:] if not meta.get("structure") else []):
             if node.tag not in {W + "p", W + "tbl"}:
                 continue
             label = text(node).strip() if node.tag == W + "p" else ""
@@ -130,6 +205,10 @@ def import_book(source, meta):
         if pending_part:
             raise ValueError(f"Unassigned body blocks: {slug}")
 
+        included_nodes = children[start:]
+        if meta.get("structure"):
+            sections, included_nodes = outline_sections(children, heading_level, meta)
+
         anchors = {}
         for section in sections:
             for node in section["nodes"]:
@@ -160,8 +239,8 @@ def import_book(source, meta):
                     if rid not in rels:
                         raise ValueError(f"Unresolved image: {slug}/{rid}")
                     target = posixpath.normpath(posixpath.join("word", rels[rid]["Target"]))
-                    name = Path(target).name
                     raw = archive.read(target)
+                    name = (hashlib.sha256(raw).hexdigest()[:12] + "-" if meta.get("structure") else "") + Path(target).name
                     with Image.open(BytesIO(raw)) as original_image:
                         width, height = original_image.size
                     (image_folder / name).write_bytes(raw)
@@ -241,15 +320,17 @@ def import_book(source, meta):
                         ilvl_node = numpr.find("w:ilvl", NS)
                         ilvl = ilvl_node.get(W + "val") if ilvl_node is not None else "0"
                         fmt = numbering.get((num_id, ilvl), "bullet")
-                        if fmt not in {"bullet", "decimal"} or ilvl != "0":
+                        if fmt not in {"bullet", "decimal", "lowerLetter", "upperLetter", "lowerRoman", "upperRoman"} or ilvl != "0":
                             raise ValueError("Unexpected list format or nesting")
-                        if list_open != (num_id, ilvl):
+                        identity = ("bullet", ilvl) if fmt == "bullet" else (num_id, ilvl)
+                        if list_open != identity:
                             if list_open:
                                 blocks.append(f"</{list_tag}>")
                             list_tag = "ul" if fmt == "bullet" else "ol"
-                            start_attr = f' start="{list_counters[(num_id, ilvl)] + 1}"' if list_tag == "ol" else ""
-                            blocks.append(f"<{list_tag}{start_attr}>")
-                            list_open = (num_id, ilvl)
+                            start_attr = f' start="{list_counters[(num_id, ilvl)] + numbering_starts.get((num_id, ilvl), 1)}"' if list_tag == "ol" else ""
+                            type_attr = f' type="{dict(lowerLetter="a", upperLetter="A", lowerRoman="i", upperRoman="I")[fmt]}"' if fmt not in {"bullet", "decimal"} else ""
+                            blocks.append(f"<{list_tag}{start_attr}{type_attr}>")
+                            list_open = identity
                         list_counters[(num_id, ilvl)] += 1
                         rendered = f'<li>{inline(node, section["slug"], caption)}</li>'
                     else:
@@ -270,12 +351,12 @@ def import_book(source, meta):
             del section["headingLevel"]
 
         report["imageReferences"] = used_image_refs
-        report["sourceBodyImageReferences"] = sum(len(n.findall(".//a:blip", NS)) for n in children[start:])
-        report["sourceBodyTables"] = sum(n.tag == W + "tbl" for n in children[start:])
+        report["sourceBodyImageReferences"] = sum(len(n.findall(".//a:blip", NS)) for n in included_nodes)
+        report["sourceBodyTables"] = sum(n.tag == W + "tbl" for n in included_nodes)
         if report["textMismatches"] or report["sourceBodyImageReferences"] != used_image_refs or report["sourceBodyTables"] != report["tables"]:
             raise ValueError(json.dumps(report, ensure_ascii=False))
-    result = {k: v for k, v in meta.items() if k not in {"chapters", "source"}}
-    result.update({"sourceFile": source.name, "published": "2026-10-13", "pages": sections})
+    result = {k: v for k, v in meta.items() if k not in {"chapters", "source", "structure", "chapterSlugs", "appendixSlugs"}}
+    result.update({"sourceFile": source.name, "published": meta.get("published", "2026-10-13"), "pages": sections})
     return result, report
 
 
@@ -283,20 +364,35 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--book", help="Import one approved book first")
+    parser.add_argument("--manifest", type=Path, help="Merge only the books in this update manifest")
     args = parser.parse_args()
-    approved = json.loads((ROOT / "design-references" / "whitepaper-library" / "book-data.json").read_text(encoding="utf-8"))
+    approved = json.loads((args.manifest or ROOT / "design-references" / "whitepaper-library" / "book-data.json").read_text(encoding="utf-8"))
     target = ROOT / "content" / "whitepapers"
     target.mkdir(parents=True, exist_ok=True)
     books, reports = [], []
     for meta in approved:
         if args.book and meta["slug"] != args.book:
             continue
-        filename = meta["source"].replace("\\", "/").rsplit("/", 1)[-1]
+        filename = meta.get("sourceFile") or meta["source"].replace("\\", "/").rsplit("/", 1)[-1]
+        if args.manifest:
+            existing = json.loads((target / "index.json").read_text(encoding="utf-8"))
+            old_book = next((b for b in existing if b["slug"] == meta["slug"]), None)
+            meta["published"] = old_book["published"] if old_book else meta["updated"]
         book, report = import_book(args.source / filename, meta)
         books.append(book)
         reports.append(report)
         print(meta["slug"], len(book["pages"]), "pages;", report["imageReferences"], "images;", report["tables"], "tables; text matches")
     if not args.book:
+        if args.manifest:
+            existing = json.loads((target / "index.json").read_text(encoding="utf-8"))
+            updates = {b["slug"]: b for b in books}
+            books = [updates.pop(b["slug"], b) for b in existing]
+            for book in updates.values():
+                index = next(i for i, b in enumerate(books) if b["slug"] == "workbuddy") + 1
+                books.insert(index, book)
+            old_reports = json.loads((ROOT / "docs/whitepapers/import-report.json").read_text(encoding="utf-8"))
+            revised = {r["book"]: r for r in reports}
+            reports = [revised[b["slug"]] if b["slug"] in revised else next(r for r in old_reports if r["book"] == b["slug"]) for b in books]
         (target / "index.json").write_text(json.dumps(books, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         report_dir = ROOT / "docs" / "whitepapers"
         report_dir.mkdir(parents=True, exist_ok=True)

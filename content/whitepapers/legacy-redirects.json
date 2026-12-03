@@ -1,0 +1,317 @@
+[
+  {
+    "source": "/whitepapers/wechat-store/introduction",
+    "destination": "/whitepapers/wechat-store/wechat-commerce",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-01",
+    "destination": "/whitepapers/wechat-store/store-opening",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-02",
+    "destination": "/whitepapers/wechat-store/store-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-03",
+    "destination": "/whitepapers/wechat-store/scores-data-and-finance",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-04",
+    "destination": "/whitepapers/wechat-store/product-management",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-05",
+    "destination": "/whitepapers/wechat-store/orders-and-service",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-06",
+    "destination": "/whitepapers/wechat-store/orders-and-service",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-07",
+    "destination": "/whitepapers/wechat-store/orders-and-service",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-08",
+    "destination": "/whitepapers/wechat-store/daily-operations",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-09",
+    "destination": "/whitepapers/wechat-store/search-and-marketing",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-10",
+    "destination": "/whitepapers/wechat-store/alliance-and-ads",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-11",
+    "destination": "/whitepapers/wechat-store/alliance-and-ads",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-12",
+    "destination": "/whitepapers/wechat-store/scores-data-and-finance",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/chapter-13",
+    "destination": "/whitepapers/wechat-store/scores-data-and-finance",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/appendix-a",
+    "destination": "/whitepapers/wechat-store/wechat-commerce",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/appendix-b",
+    "destination": "/whitepapers/wechat-store/store-opening",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/appendix-c",
+    "destination": "/whitepapers/wechat-store/daily-operations",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-store/appendix-d",
+    "destination": "/whitepapers/wechat-store/compliance",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-01",
+    "destination": "/whitepapers/wechat-ads/tool-selection",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-02",
+    "destination": "/whitepapers/wechat-ads/tool-selection",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-03",
+    "destination": "/whitepapers/wechat-ads/store-advertising",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-04",
+    "destination": "/whitepapers/wechat-ads/wechat-beans",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-05",
+    "destination": "/whitepapers/wechat-ads/adq-and-amy",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-06",
+    "destination": "/whitepapers/wechat-ads/combined-strategies",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-07",
+    "destination": "/whitepapers/wechat-ads/combined-strategies",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-08",
+    "destination": "/whitepapers/wechat-ads/store-heating",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-09",
+    "destination": "/whitepapers/wechat-ads/creative-and-ai",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-10",
+    "destination": "/whitepapers/wechat-ads/data-diagnostics",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-11",
+    "destination": "/whitepapers/wechat-ads/industry-cases",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/chapter-12",
+    "destination": "/whitepapers/wechat-ads/growth-stages",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/appendix-a",
+    "destination": "/whitepapers/wechat-ads/toolkit-checks",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/appendix-b",
+    "destination": "/whitepapers/wechat-ads/toolkit-roi",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/appendix-c",
+    "destination": "/whitepapers/wechat-ads/tool-selection",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/wechat-ads/appendix-d",
+    "destination": "/whitepapers/wechat-ads/introduction",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/introduction",
+    "destination": "/whitepapers/workbuddy/understanding-workbuddy",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-01",
+    "destination": "/whitepapers/workbuddy/understanding-workbuddy",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-02",
+    "destination": "/whitepapers/workbuddy/getting-started",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-03",
+    "destination": "/whitepapers/workbuddy/getting-started",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-04",
+    "destination": "/whitepapers/workbuddy/getting-started",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-05",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-06",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-07",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-08",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-09",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-10",
+    "destination": "/whitepapers/workbuddy/case-03",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-11",
+    "destination": "/whitepapers/workbuddy/case-04",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-12",
+    "destination": "/whitepapers/workbuddy/case-01",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-13",
+    "destination": "/whitepapers/workbuddy/case-07",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-14",
+    "destination": "/whitepapers/workbuddy/case-10",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-15",
+    "destination": "/whitepapers/workbuddy/case-02",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-16",
+    "destination": "/whitepapers/workbuddy/case-14",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-17",
+    "destination": "/whitepapers/workbuddy/case-24",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-18",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-19",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-20",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-21",
+    "destination": "/whitepapers/workbuddy/advanced-setup",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-22",
+    "destination": "/whitepapers/workbuddy/team-adoption",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-23",
+    "destination": "/whitepapers/workbuddy/practical-cases",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/chapter-24",
+    "destination": "/whitepapers/workbuddy/team-adoption",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/appendix-a",
+    "destination": "/whitepapers/workbuddy/getting-started",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/appendix-b",
+    "destination": "/whitepapers/workbuddy/team-adoption",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/appendix-c",
+    "destination": "/whitepapers/workbuddy/practical-cases",
+    "permanent": true
+  },
+  {
+    "source": "/whitepapers/workbuddy/appendix-d",
+    "destination": "/whitepapers/workbuddy/team-adoption",
+    "permanent": true
+  }
+]

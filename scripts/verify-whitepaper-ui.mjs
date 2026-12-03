@@ -33,7 +33,7 @@ const shot = async (name, locator) => {
 
 try {
   await load("/whitepapers")
-  assert(await page.locator(".wp-book-row").count() === 5, "Library book count")
+  assert(await page.locator(".wp-book-row").count() === catalog.length, "Library book count")
   await noOverflow("Desktop library")
   await shot("library-desktop")
   await page.locator("#whitepaper-search").fill("PPT")
@@ -46,7 +46,7 @@ try {
     assert(await page.locator(".wp-overview-groups li").count() === book.pages.length, `${book.slug} complete directory`)
   }
   await shot("overview-desktop")
-  await load("/whitepapers/workbuddy/chapter-04")
+  await load("/whitepapers/workbuddy/case-02")
   assert(await page.locator(".wp-sidebar").isVisible(), "Desktop chapter sidebar")
   assert(await page.locator(".wp-prose").evaluate((el) => getComputedStyle(el).fontSize) === "18px", "Default body font")
   await page.getByRole("button", { name: "字号 A+" }).click()
@@ -81,21 +81,23 @@ try {
     await noOverflow("Mobile overview " + book.slug)
   }
   await shot("overview-mobile")
-  for (const route of ["/whitepapers/wechat-store/chapter-09", "/whitepapers/wechat-ads/chapter-01", "/whitepapers/geo/chapter-09", "/whitepapers/ai-tools/appendix-a", "/whitepapers/workbuddy/chapter-04"]) {
+  for (const route of ["/whitepapers/wechat-store/daily-operations", "/whitepapers/wechat-ads/tool-selection", "/whitepapers/geo/chapter-09", "/whitepapers/ai-tools/appendix-a", "/whitepapers/workbuddy/case-02", "/whitepapers/workbuddy-scenarios/scene-1-1"]) {
     await load(route)
     await noOverflow("Mobile reader " + route)
   }
+  await load("/whitepapers/workbuddy/case-02")
   await page.getByRole("button", { name: "目录", exact: true }).click()
   assert(await page.getByRole("dialog", { name: /章节目录/ }).isVisible(), "Mobile drawer")
   assert(await page.evaluate(() => document.body.style.overflow === "hidden"), "Mobile background scroll locked")
   await page.keyboard.press("Escape")
   assert(!(await page.locator(".wp-drawer").count()), "Mobile drawer Escape")
   await page.getByRole("button", { name: "目录", exact: true }).click()
-  await page.locator(".wp-drawer a[href$='/chapter-05']").click()
-  await page.waitForURL("**/workbuddy/chapter-05")
+  await page.locator(".wp-drawer a[href$='/case-03']").click()
+  await page.waitForURL("**/workbuddy/case-03")
   assert(!(await page.locator(".wp-drawer").count()), "Drawer chapter navigation")
-  await load("/whitepapers/workbuddy/chapter-04")
+  await load("/whitepapers/workbuddy/case-02")
   await shot("reader-mobile")
+  await load("/whitepapers/ai-tools/appendix-a")
   const table = page.locator(".wp-table-scroll").first()
   await table.scrollIntoViewIfNeeded()
   assert(await table.evaluate((el) => el.scrollWidth > el.clientWidth), "Wide table local overflow")
@@ -107,20 +109,20 @@ try {
   await shot("library-mobile")
   await load("/")
   assert(await page.locator("#home-whitepapers-title").count() === 1, "Homepage section")
-  assert(await page.locator(".wp-book-row-compact").count() === 5, "Homepage five books")
+  assert(await page.locator(".wp-book-row-compact").count() === catalog.length, "Homepage book count")
   await noOverflow("Mobile homepage")
   await shot("home-whitepapers-mobile", page.locator("section[aria-labelledby='home-whitepapers-title']"))
   await page.setViewportSize({ width: 1440, height: 1000 })
   await shot("home-whitepapers-desktop", page.locator("section[aria-labelledby='home-whitepapers-title']"))
   const noJS = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } })
   const staticPage = await noJS.newPage()
-  await staticPage.goto(base + "/whitepapers/workbuddy/chapter-04")
+  await staticPage.goto(base + "/whitepapers/workbuddy/case-02")
   assert((await staticPage.locator(".wp-prose").innerText()).includes("会议纪要"), "SSR body without JS")
   await staticPage.locator(".wp-page-nav a").last().click()
-  assert(staticPage.url().endsWith("chapter-05"), "No-JS next chapter")
+  assert(staticPage.url().endsWith("case-03"), "No-JS next chapter")
   await noJS.close()
   assert(errors.length === 0, JSON.stringify(errors))
-  const result = { status: "passed", base, viewports: ["1440x1000", "390x844"], checks: ["five homepage/library books", "all five complete directories", "chapter search", "18/20px fonts", "paper color and focus", "copy chapter", "image zoom and keyboard close", "section-level reading resume", "mobile drawer/navigation", "locally scrolling wide tables", "no page overflow", "SSR content and navigation without JS"], errors }
+  const result = { status: "passed", base, books: catalog.length, viewports: ["1440x1000", "390x844"], checks: ["all homepage/library books", "all complete directories", "chapter search", "18/20px fonts", "paper color and focus", "copy chapter", "image zoom and keyboard close", "section-level reading resume", "mobile drawer/navigation", "locally scrolling wide tables", "no page overflow", "SSR content and navigation without JS"], errors }
   fs.writeFileSync(path.join(out, "ui-verification.json"), JSON.stringify(result, null, 2) + "\n")
   console.log(JSON.stringify(result))
 } finally { await browser.close() }

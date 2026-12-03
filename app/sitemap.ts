@@ -42,8 +42,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const whitepaperRoutes = whitepapers.flatMap((book) => [
-    { url: absoluteUrl(`/whitepapers/${book.slug}`), lastModified: new Date(book.published), changeFrequency: "monthly" as const, priority: 0.85 },
-    ...book.pages.map((page) => ({ url: absoluteUrl(`/whitepapers/${book.slug}/${page.slug}`), lastModified: new Date(book.published), changeFrequency: "monthly" as const, priority: 0.7 }))
+    { url: absoluteUrl(`/whitepapers/${book.slug}`), lastModified: new Date(book.updated || book.published), changeFrequency: "monthly" as const, priority: 0.85 },
+    ...book.pages.map((page) => ({ url: absoluteUrl(`/whitepapers/${book.slug}/${page.slug}`), lastModified: new Date(book.updated || book.published), changeFrequency: "monthly" as const, priority: 0.7 }))
   ])
   return [...staticRoutes, ...knowledgeRoutes, ...articleRoutes, ...courseRoutes, ...lessonRoutes, ...whitepaperRoutes]
 }

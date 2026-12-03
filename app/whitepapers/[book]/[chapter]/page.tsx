@@ -26,7 +26,7 @@ export default async function WhitepaperChapterPage({ params }: Props) {
   return <>
     <JsonLd data={{ "@context": "https://schema.org", "@type": "Chapter", name: page.label, url: absoluteUrl(url), inLanguage: "zh-CN", isAccessibleForFree: true, isPartOf: { "@type": "Book", "@id": absoluteUrl(`/whitepapers/${slug}#book`), name: book.title }, author: { "@type": "Person", "@id": absoluteUrl("/#person"), name: "宏", url: absoluteUrl("/about") } }} />
     <JsonLd data={breadcrumbJsonLd([{ name: "首页", url: "/" }, { name: "白皮书", url: "/whitepapers" }, { name: book.title, url: `/whitepapers/${slug}` }, { name: page.label, url }])} />
-    <WhitepaperReader book={{ slug, title: book.title, version: book.version, date: book.date }} page={page} groups={getWhitepaperGroups(book)} toc={toc} previous={book.pages[index - 1]} next={book.pages[index + 1]}>
+    <WhitepaperReader book={{ slug, title: book.title, version: book.version, date: book.date, updated: book.updated }} page={page} groups={getWhitepaperGroups(book)} toc={toc} previous={book.pages[index - 1]} next={book.pages[index + 1]}>
       <div className="content-body wp-prose" dangerouslySetInnerHTML={{ __html: html }} />
     </WhitepaperReader>
   </>

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "wechat-store",
+    "sourceFile": "微信小店新商家经营白皮书.docx",
+    "title": "微信小店开店与经营指南",
+    "subtitle": "从零基础入驻、后台配置，到日常经营与合规",
+    "audience": "第一次开店、需要配置后台并开展日常经营的微信小店商家",
+    "pitch": "先把小店开明白，再把每天的经营做好。",
+    "color": "#087b41",
+    "version": "2026-12网页整理版",
+    "date": null,
+    "updated": "2026-12-03",
+    "outcomes": ["准备材料并完成开店", "配置商品、订单与营销工具", "看懂数据并守住经营红线"],
+    "structure": "chapters",
+    "chapterSlugs": ["wechat-commerce", "store-opening", "store-setup", "product-management", "orders-and-service", "search-and-marketing", "alliance-and-ads", "scores-data-and-finance", "daily-operations", "compliance"]
+  },
+  {
+    "slug": "wechat-ads",
+    "sourceFile": "微信电商投手实战手册：小店投放、小店加热、微信豆与 ADQ 组合实战.docx",
+    "title": "微信电商投手实战手册",
+    "subtitle": "小店投放、小店加热、微信豆与ADQ：选工具、算成本、做组合投放",
+    "audience": "已有可售商品、需要开展投放测试与组合投放的商家和投手",
+    "pitch": "先算清账，再做测试，逐步找到适合自己的投放组合。",
+    "color": "#2458d3",
+    "version": "2026-12网页整理版",
+    "date": null,
+    "updated": "2026-12-03",
+    "outcomes": ["区分四类投放通道", "核算保本ROI与投放成本", "按阶段组合投放、排查异常"],
+    "structure": "chapters",
+    "chapterSlugs": ["wechat-advertising", "tool-selection", "store-advertising", "store-heating", "wechat-beans", "adq-and-amy", "growth-stages", "combined-strategies", "bidding-and-audiences", "industry-cases", "risk-and-compliance", "creative-and-ai", "data-diagnostics"],
+    "appendixSlugs": {"A": "toolkit-checks", "B": "toolkit-roi", "C": "toolkit-appeals"}
+  },
+  {
+    "slug": "workbuddy",
+    "sourceFile": "WorkBuddy 实战场景白皮书.docx",
+    "title": "WorkBuddy办公实战指南",
+    "subtitle": "从安装与能力配置，到30个工作案例和团队落地",
+    "audience": "希望把AI用于具体工作的非技术岗位职场人和中小团队管理者",
+    "pitch": "先学会使用，再选一个案例，把工作真正交付出来。",
+    "color": "#0b0f14",
+    "version": "2026-12网页整理版",
+    "date": null,
+    "updated": "2026-12-03",
+    "outcomes": ["完成安装、模式选择与能力配置", "按30个工作案例逐项练习", "建立团队使用与数据安全规范"],
+    "structure": "workbuddy-cases",
+    "chapterSlugs": ["understanding-workbuddy", "getting-started", "advanced-setup", "practical-cases", "team-adoption"]
+  },
+  {
+    "slug": "workbuddy-scenarios",
+    "sourceFile": "WorkBuddy应用场景大汇总.docx",
+    "title": "WorkBuddy应用场景速查手册",
+    "subtitle": "8大类45个场景：从办公、内容和知识管理，到岗位与行业应用",
+    "audience": "已经开始使用WorkBuddy，希望按工作场景查找方法、模板与能力要求的读者",
+    "pitch": "带着手头的任务，找到可以照着做的场景。",
+    "color": "#0c6b73",
+    "version": "2026-12网页整理版",
+    "date": null,
+    "updated": "2026-12-03",
+    "outcomes": ["按8类任务快速找到对应场景", "查清准备条件、操作步骤与提示词", "对照注意事项和来源继续实践"],
+    "structure": "scenes"
+  }
+]

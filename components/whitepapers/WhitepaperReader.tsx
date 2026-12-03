@@ -7,10 +7,11 @@ import { ArrowLeft, BookOpen, ChevronLeft, ChevronRight, Copy, Menu, X, ZoomIn }
 
 import type { WhitepaperPage } from "@/lib/whitepapers"
 import { READING_EVENT, readingKey, readPosition, type ReadingPosition } from "./ReadingContinue"
+import { BookDates } from "./BookDetails"
 
 type Toc = { id: string; text: string; level: number }
 type Group = { title: string; pages: WhitepaperPage[] }
-type Props = { book: { slug: string; title: string; version: string; date: string }; page: WhitepaperPage; groups: Group[]; toc: Toc[]; previous?: WhitepaperPage; next?: WhitepaperPage; children: ReactNode }
+type Props = { book: { slug: string; title: string; version: string; date: string | null; updated?: string }; page: WhitepaperPage; groups: Group[]; toc: Toc[]; previous?: WhitepaperPage; next?: WhitepaperPage; children: ReactNode }
 
 export function WhitepaperReader({ book, page, groups, toc, previous, next, children }: Props) {
   const [drawer, setDrawer] = useState(false)
@@ -139,13 +140,13 @@ export function WhitepaperReader({ book, page, groups, toc, previous, next, chil
       <div className="wp-reader-grid">
         <aside className="wp-sidebar"><Link className="wp-sidebar-title" href={`/whitepapers/${book.slug}`}><BookOpen size={17} />本书目录</Link>{chapterNav()}</aside>
         <article ref={article} className="wp-reader-article" id="reading-content">
-          <p className="wp-category">{page.kind === "chapter" ? `第 ${page.number} 章` : page.kind === "appendix" ? `附录 ${page.number}` : "阅读导引"}</p>
+          <p className="wp-category">{page.kind === "chapter" ? `第 ${page.number} 章` : page.kind === "appendix" ? `附录 ${page.number}` : page.kind === "case" ? `实战案例 ${page.number}` : page.kind === "scene" ? `应用场景 ${page.number}` : "阅读导引"}</p>
           <h1>{page.title}</h1>
-          <p className="wp-meta">宏 / 编写 · {book.version} · 资料核对 <time dateTime={book.date}>{book.date}</time> · 约{Math.max(1, Math.ceil(page.characters / 450))}分钟阅读</p>
+          <p className="wp-meta">宏 / 编写 · {book.version}<br /><BookDates book={book} /> · 约{Math.max(1, Math.ceil(page.characters / 450))}分钟阅读</p>
           <div className="wp-reading-note"><span>支持点击图片放大、横向滚动表格。</span><button onClick={copy}><Copy size={14} />复制本章文字</button></div>
           <div className="wp-copy-status" role="status" aria-live="polite">{notice}</div>
           {children}
-          <div className="wp-chapter-source"><p>宏个人编写与整理 · {book.title} · {book.version}</p><p>资料核对日期为 {book.date}。文中的来源、示例与案例边界按原稿保留；平台规则与产品能力更新时，请核对对应官方入口。</p><p>阅读位置仅保存在当前浏览器，不跨设备同步。<Link href="/about#contact">有具体问题，联系宏 ↗</Link></p></div>
+          <div className="wp-chapter-source"><p>宏个人编写与整理 · {book.title} · {book.version}</p><p><BookDates book={book} />。文中的来源、示例与案例表述按原稿保留；网页整理不代表对其中的效果数据重新做过核验。平台规则与产品能力更新时，请核对对应官方入口。</p><p>阅读位置仅保存在当前浏览器，不跨设备同步。<Link href="/about#contact">有具体问题，联系宏 ↗</Link></p></div>
           <nav className="wp-page-nav" aria-label="上下章">
             {previous ? <Link href={`/whitepapers/${book.slug}/${previous.slug}`}><span><ChevronLeft size={15} />上一篇</span><strong>{previous.label}</strong></Link> : <Link href={`/whitepapers/${book.slug}`}><span>← 返回本书</span><strong>导读与完整目录</strong></Link>}
             {next ? <Link href={`/whitepapers/${book.slug}/${next.slug}`}><span>下一篇<ChevronRight size={15} /></span><strong>{next.label}</strong></Link> : <Link href="/whitepapers"><span>继续探索 ↗</span><strong>看看其他实战指南</strong></Link>}

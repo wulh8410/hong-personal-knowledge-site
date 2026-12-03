@@ -1,13 +1,14 @@
 {
   "status": "passed",
-  "base": "http://127.0.0.1:3005",
+  "base": "http://127.0.0.1:3007",
+  "books": 6,
   "viewports": [
     "1440x1000",
     "390x844"
   ],
   "checks": [
-    "five homepage/library books",
-    "all five complete directories",
+    "all homepage/library books",
+    "all complete directories",
     "chapter search",
     "18/20px fonts",
     "paper color and focus",

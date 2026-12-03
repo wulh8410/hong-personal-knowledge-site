@@ -17,7 +17,7 @@ export function GET() {
 ## 主要页面
 
 - [首页](${siteConfig.url}/): 个人介绍、实践范围、关键问题与近期内容。
-- [白皮书](${siteConfig.url}/whitepapers): 微信小店经营、视频号与小店投放、AI工具、WorkBuddy办公和企业GEO五份完整实战指南，含章节与附录。
+- [白皮书](${siteConfig.url}/whitepapers): 微信小店经营、微信电商投手、AI工具、WorkBuddy办公、WorkBuddy应用场景速查和企业GEO六份完整实战指南，含章节、案例与场景目录。
 - [文章](${siteConfig.url}/articles): 按主题整理的微信生态实战文章。
 - [知识库](${siteConfig.url}/knowledge): 官方资料查询与专题知识路径。
 - [小课堂](${siteConfig.url}/courses): 由真实培训资料整理的体系化课程。

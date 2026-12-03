@@ -15,6 +15,8 @@
 
 ## 本次记录
 
+- 2026-12-03：用户提供 `D:\Downloads` 下四份新稿，明确要求提交GitHub并正式部署：更新微信小店经营、微信投放、WorkBuddy实战，新增WorkBuddy应用场景速查。新版导出文档主要使用段落`outlineLvl`而非Heading样式，且印刷总目录与正文标题重复；导入必须按实际大纲识别，案例/场景独立成页。旧章节按主题永久跳转至新版对应内容，保留既有书籍入口；旧阅读位置不跨版本强行恢复。新稿没有资料核对日期和原始版本号，使用明确的“网页整理版/网页更新”标识，不伪造核验日期；AI工具与GEO原稿内容保持不变。维护说明见 `docs/whitepapers/implementation.md`。
+
 - 2026-11-02：全站接入 `geo.hong1234.com` 的 GEO 监测脚本，安装位置为根布局 `app/layout.tsx`，使用 Next.js `Script` 的 `afterInteractive` 策略覆盖所有页面且不阻塞首屏；监测实例 ID 仅保存在代码配置中，不在项目记忆重复记录。
 - 2026-10-13：用户已确认五本白皮书设计与新名称，并明确授权开发后提交、部署更新。正式实现沿用主页独立入口、书架、单书导读与逐章阅读；阅读小节仅在当前浏览器保存，无账号与跨设备同步。原稿资料核对日与网页发布日期分开，原图无损保留。发布沿用GitHub `main`触发Vercel Production集成，不依赖当前机器的Vercel CLI登录缓存；维护与完整性核验说明位于 `docs/whitepapers/implementation.md`。
 - 2026-10-13：用户提供五份白皮书，源稿位置为 `C:\Users\xiang\Desktop\白皮书`，参考阅读站为 `https://workbuddy.homes/bluebook/`。初次交付展示设计提案与可点击原型，位于 `design-references/whitepaper-library`；建议主页每本独立入口、集合书架、单书导读目录与逐章阅读，名称优化为具体用途导向的“指南”。初次原型仅含真实目录与正文节选；用户随后确认方案，正式开发记录见本日新增项。

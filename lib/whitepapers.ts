@@ -9,7 +9,7 @@ export type WhitepaperPage = {
   slug: string
   title: string
   label: string
-  kind: "chapter" | "appendix" | "introduction"
+  kind: "chapter" | "appendix" | "introduction" | "case" | "scene"
   number: number | string
   part: string
   characters: number
@@ -24,8 +24,9 @@ export type Whitepaper = {
   pitch: string
   color: string
   version: string
-  date: string
+  date: string | null
   published: string
+  updated?: string
   outcomes: string[]
   sourceFile: string
   pages: WhitepaperPage[]
@@ -35,9 +36,10 @@ export const whitepapers = catalog as Whitepaper[]
 
 export const bookCoverTitles: Record<string, string[]> = {
   "wechat-store": ["微信小店", "开店与经营"],
-  "wechat-ads": ["视频号与小店", "投放实战"],
+  "wechat-ads": ["微信电商投手", "组合投放实战"],
   "ai-tools": ["AI工具", "上手与应用"],
   workbuddy: ["WorkBuddy", "办公实战"],
+  "workbuddy-scenarios": ["WorkBuddy", "场景速查手册"],
   geo: ["企业GEO", "实战指南"]
 }
 
@@ -46,14 +48,16 @@ export const bookCategories: Record<string, string> = {
   "wechat-ads": "微信经营 / 投放篇",
   "ai-tools": "AI应用 / 入门篇",
   workbuddy: "AI应用 / 办公篇",
+  "workbuddy-scenarios": "AI应用 / 场景速查",
   geo: "GEO / 企业实践"
 }
 
 export const readingPaths: Record<string, string> = {
-  "wechat-store": "首次开店先读第1—8章，按商品发布所需提前配置物流与售后；已有订单，再按需要查营销、联盟、投放和罗盘。",
-  "wechat-ads": "先读第1—2章厘清工具与预算；准备投哪一条路径，就到第3—8章查操作；第10章用来记录与排查结果。三种工具不必依次使用。",
+  "wechat-store": "首次开店先读第1—2章，再按第3—8章配置实际要用的后台功能；第9章梳理冷启动与日常安排，第10章查经营红线。",
+  "wechat-ads": "先读第1—2章分清工具、核算成本；第3—6章按投放通道查操作；第7—10章看阶段策略、组合与案例；第11—13章用于风控、素材和异常排查。",
   "ai-tools": "先读第1—2章，学会选工具、提要求和检查成果；再按写作、资料、图像、视频、办公、编程或自动化任务选读。",
-  workbuddy: "第一次使用先读第1—4章；已经安装，直接从第4章动手；有明确工作，在第10—17章按场景查找。",
+  workbuddy: "第一次使用先读第1—3章，完成安装与能力配置；再从第4章的30个案例中选一个工作任务动手，第5章用于团队落地与避坑。",
+  "workbuddy-scenarios": "按日常办公、知识管理、内容创作、零代码与自动化、职能岗位、金融投研、教育教学、生活与企业应用八类查找。每个场景可独立阅读，先核对准备条件，再看流程与注意事项。",
   geo: "先读第1章理解GEO，第2章选定一个业务试点；第12章提供执行安排。开展过程中再回到内容、发布、监测和咨询承接章节。"
 }
 
@@ -71,7 +75,7 @@ export function getWhitepaperGroups(book: Whitepaper) {
   }
   const groups: { title: string; pages: WhitepaperPage[] }[] = []
   for (const page of book.pages) {
-    const title = page.kind === "introduction" ? "开始阅读" : page.kind === "appendix" ? "附录与常用资料" : ranges[book.slug].find(([max]) => Number(page.number) <= max)![1]
+    const title = page.kind === "introduction" ? "开始阅读" : page.kind === "appendix" ? "附录与常用资料" : page.part || ranges[book.slug]?.find(([max]) => Number(page.number) <= max)?.[1] || "正文目录"
     let group = groups.find((item) => item.title === title)
     if (!group) { group = { title, pages: [] }; groups.push(group) }
     group.pages.push(page)
@@ -94,7 +98,7 @@ export function whitepaperJsonLd(book: Whitepaper) {
     "@context": "https://schema.org", "@type": "Book", "@id": absoluteUrl(`/whitepapers/${book.slug}#book`),
     name: book.title, alternateName: book.sourceFile.replace(/\.docx$/, ""), description: book.subtitle,
     url: absoluteUrl(`/whitepapers/${book.slug}`), inLanguage: "zh-CN", bookFormat: "https://schema.org/EBook",
-    version: book.version, datePublished: book.published, isAccessibleForFree: true,
+    version: book.version, datePublished: book.published, ...(book.updated ? { dateModified: book.updated } : {}), isAccessibleForFree: true,
     author: { "@type": "Person", "@id": absoluteUrl("/#person"), name: "宏", url: absoluteUrl("/about") },
     hasPart: book.pages.map((page) => ({ "@type": "Chapter", name: page.label, url: absoluteUrl(`/whitepapers/${book.slug}/${page.slug}`) }))
   }
